@@ -9,7 +9,7 @@
 - `src/lib/text.py` — функции анализа текста из ЛР3.
 - `src/lab05/` — функции конвертации из ЛР5.
 - `data/lab06/samples/` — входные данные.
-- `data/out/` — результаты.
+- `data/lab06/out/` — результаты.
 - `images/lab06/` — скриншоты.
 
 Все команды запускаются из корня проекта. Для xlsx нужен openpyxl.
@@ -119,7 +119,6 @@ python3 -m src.lab06.cli_text stats --input data/lab06/samples/people.txt --top 
 ## cli_convert.py
 
 ```bash
-python -m src.lab06.cli_text cat --help
 python3 -m src.lab06.cli_text cat --input data/lab06/samples/people.csv -n
 ```
 ![](../../images/lab06/07.png)
