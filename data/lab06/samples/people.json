@@ -1,5 +1,4 @@
-[
-  {"name": "Alice", "age": 22},
-  {"name": "Bob", "city": "Moscow"},
-  {"name": "Carlos", "age": 19, "city": "Kazan"}
-]
+age,city,name
+22,,Alice
+,Moscow,Bob
+19,Kazan,Carlos
